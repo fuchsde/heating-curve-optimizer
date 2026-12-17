@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Heizungssensoren",
+        "description": "Wähle deinen Außentemperatursensor sowie optional Vorlauf- und Rücklaufsensoren.",
+        "data": {
+          "outside_temp_entity": "Außentemperatursensor",
+          "supply_temp_entity": "Vorlauftemperatursensor (optional)",
+          "return_temp_entity": "Rücklauftemperatursensor (optional)"
+        }
+      },
+      "add_room": {
+        "title": "Raum hinzufügen ({count} hinzugefügt)",
+        "description": "Wähle Thermostat, Ventilöffnungs-Entität (0–100%) und optional einen Fensterkontakt.",
+        "data": {
+          "name": "Raumname",
+          "climate_entity": "Thermostat (climate)",
+          "valve_entity": "Ventilöffnung (%)",
+          "window_entity": "Fensterkontakt (optional)",
+          "add_another": "Weiteren Raum hinzufügen"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Schwellenwerte",
+        "data": {
+          "low_valve_threshold": "Niedrige Ventilöffnung (%)",
+          "high_valve_threshold": "Hohe Ventilöffnung (%)",
+          "temp_tolerance": "Soll-Toleranz (°C)",
+          "external_heat_delta": "Fremdwärme-Schwelle (°C über Soll)",
+          "mild_outside_temp": "Grenze mild/kalt für Offset vs. Steilheit (°C)",
+          "fault_hours": "Stunden mit hohem Ventil + zu kalt bis Störungsalarm"
+        }
+      }
+    }
+  }
+}

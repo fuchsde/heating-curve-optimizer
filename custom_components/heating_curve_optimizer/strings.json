@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Heating System Sensors",
+        "description": "Select your outside temperature sensor and optional supply/return pipe sensors.",
+        "data": {
+          "outside_temp_entity": "Outside temperature sensor",
+          "supply_temp_entity": "Supply temperature sensor (optional)",
+          "return_temp_entity": "Return temperature sensor (optional)"
+        }
+      },
+      "add_room": {
+        "title": "Add Heated Room ({count} added)",
+        "description": "Select a room thermostat, its valve opening entity (0–100%), and an optional window contact.",
+        "data": {
+          "name": "Room name",
+          "climate_entity": "Climate / Thermostat entity",
+          "valve_entity": "Valve opening entity (%)",
+          "window_entity": "Window contact (optional)",
+          "add_another": "Add another room"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Optimizer Thresholds",
+        "data": {
+          "low_valve_threshold": "Low valve threshold (%)",
+          "high_valve_threshold": "High valve threshold (%)",
+          "temp_tolerance": "Target temperature tolerance (°C)",
+          "external_heat_delta": "External heat delta (°C above target)",
+          "mild_outside_temp": "Mild/cold split temperature (°C)",
+          "fault_hours": "Hours at high valve + cold before fault alert"
+        }
+      }
+    }
+  }
+}

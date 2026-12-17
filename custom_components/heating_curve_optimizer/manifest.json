@@ -1,0 +1,10 @@
+{
+  "domain": "heating_curve_optimizer",
+  "name": "Heating Curve Optimizer",
+  "codeowners": ["@fuden"],
+  "config_flow": true,
+  "documentation": "https://github.com/example/heating-curve-optimizer",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/example/heating-curve-optimizer/issues",
+  "version": "0.1.0"
+}
